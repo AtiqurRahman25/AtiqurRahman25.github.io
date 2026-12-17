@@ -9,8 +9,6 @@
    1. TAILWIND CONFIGURATION
 ===================================================== */
 
-// Make sure Tailwind CDN is loaded before this file.
-
 if (typeof tailwind !== "undefined") {
 
     tailwind.config = {
