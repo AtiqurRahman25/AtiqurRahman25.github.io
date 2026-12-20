@@ -163,7 +163,7 @@
                                 class="inline-block w-0.5 h-7 ml-1 bg-slate-900 animate-blink"></span>
                         </h1>
                         <p class="text-brand-600 font-semibold text-sm mt-1">B.Sc. in Computer Science & Engineering |
-                            AI & Machine Learning Researcher</p>
+                            Machine Learning & Computer Vision Researcher</p>
                     </div>
 
                     <p class="text-slate-600 text-sm leading-relaxed">
@@ -196,39 +196,157 @@
             </div>
 
             <!-- Research Overview Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
 
-                <div class="card-illustrative rounded-2xl p-5 space-y-2">
-                    <div
-                        class="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center text-brand-600 font-bold">
-                        <i class="fa-solid fa-brain text-lg"></i>
+            <div class="card-illustrative rounded-2xl p-6 md:p-8 relative overflow-hidden">
+
+                <div class="flex items-center justify-between mb-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600">
+                        Areas of Interest
+                    </span>
+
+                    <div class="flex gap-2">
+                        <button onclick="prevSlide()"
+                            class="w-9 h-9 rounded-full border border-slate-200 flex items-center justify-center hover:bg-brand-50">
+                            <i class="fa-solid fa-arrow-left text-sm"></i>
+                        </button>
+                        <button onclick="nextSlide()"
+                            class="w-9 h-9 rounded-full border border-slate-200 flex items-center justify-center hover:bg-brand-50">
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </button>
                     </div>
-                    <h3 class="text-sm font-bold text-slate-900">Medical AI</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">Developing self-supervised representations for
-                        diagnostic pathology with limited annotated datasets.</p>
                 </div>
 
-                <div class="card-illustrative rounded-2xl p-5 space-y-2">
-                    <div
-                        class="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center text-brand-600 font-bold">
-                        <i class="fa-solid fa-diagram-project text-lg"></i>
+                <div class="relative min-h-[230px] flex items-center" id="researchCarousel">
+                    <div class="carousel-slide active w-full grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <span class="text-xs text-brand-600 font-semibold">01 / 05</span>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-3">Medical Image Analysis</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mt-3">
+                                Comparing CNN and Transformer architectures for comminuted bone fracture classification from X-ray images (IEEE BECITHCON 2026).
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">CNN vs Transformer</span>
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">Healthcare AI</span>
+                            </div>
+                        </div>
+                        <div class="h-44 rounded-2xl bg-brand-50 flex items-center justify-center">
+                            <i class="fa-solid fa-bone text-7xl text-brand-600"></i>
+                        </div>
                     </div>
-                    <h3 class="text-sm font-bold text-slate-900">Graph Neural Nets</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">Modeling spatial and structural relational
-                        topologies in ophthalmic and retinal imaging scan data.</p>
+
+                    <div class="carousel-slide hidden w-full grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <span class="text-xs text-brand-600 font-semibold">02 / 05</span>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-3">Computer Vision &amp; Dataset Curation</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mt-3">
+                                Building reliable gesture-recognition data, including UbhayLipi: 83 classes, SHA-256 duplicate detection and cross-class analysis.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">Sign Language</span>
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">Deduplication</span>
+                            </div>
+                        </div>
+                        <div class="h-44 rounded-2xl bg-brand-50 flex items-center justify-center">
+                            <i class="fa-solid fa-hands text-7xl text-brand-600"></i>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide hidden w-full grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <span class="text-xs text-brand-600 font-semibold">03 / 05</span>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-3">Explainable AI &amp; Predictive Modeling</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mt-3">
+                                Hybrid stacking ensembles with XAI to predict mathematics avoidance behavior, built on an original dataset of 1,953 student responses (SMADS).
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">XAI</span>
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">Ensemble Learning</span>
+                            </div>
+                        </div>
+                        <div class="h-44 rounded-2xl bg-brand-50 flex items-center justify-center">
+                            <i class="fa-solid fa-chart-line text-7xl text-brand-600"></i>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide hidden w-full grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <span class="text-xs text-brand-600 font-semibold">04 / 05</span>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-3">ML for IoT &amp; Seismic Warning</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mt-3">
+                                SeismoGuard: a distributed ML and IoT prototype for early earthquake warning, trained on the Stanford Earthquake Dataset (STEAD).
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">IoT</span>
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">Distributed ML</span>
+                            </div>
+                        </div>
+                        <div class="h-44 rounded-2xl bg-brand-50 flex items-center justify-center">
+                            <i class="fa-solid fa-house-crack text-7xl text-brand-600"></i>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide hidden w-full grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <span class="text-xs text-brand-600 font-semibold">05 / 05</span>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-3">Intelligent Automation &amp; OCR</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mt-3">
+                                Python and Tesseract OCR text extraction, Selenium testing, and UiPath REFramework and n8n workflows for business processes.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mt-5">
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">RPA</span>
+                                <span class="text-xs px-3 py-1 rounded-full bg-brand-50 text-brand-600">OCR</span>
+                            </div>
+                        </div>
+                        <div class="h-44 rounded-2xl bg-brand-50 flex items-center justify-center">
+                            <i class="fa-solid fa-robot text-7xl text-brand-600"></i>
+                        </div>
+                    </div>
+
                 </div>
 
-                <div class="card-illustrative rounded-2xl p-5 space-y-2">
-                    <div
-                        class="w-10 h-10 rounded-xl bg-brand-50 flex items-center justify-center text-brand-600 font-bold">
-                        <i class="fa-solid fa-eye text-lg"></i>
+                <div class="flex items-center justify-between mt-6">
+                    <div class="flex gap-2" id="carouselDots">
+                        <button class="w-6 h-2 rounded-full bg-brand-600" onclick="goToSlide(0)"></button>
+                        <button class="w-2 h-2 rounded-full bg-slate-300" onclick="goToSlide(1)"></button>
+                        <button class="w-2 h-2 rounded-full bg-slate-300" onclick="goToSlide(2)"></button>
+                        <button class="w-2 h-2 rounded-full bg-slate-300" onclick="goToSlide(3)"></button>
+                        <button class="w-2 h-2 rounded-full bg-slate-300" onclick="goToSlide(4)"></button>
                     </div>
-                    <h3 class="text-sm font-bold text-slate-900">Vision Transformers</h3>
-                    <p class="text-xs text-slate-600 leading-relaxed">Investigating multimodal cross-attention
-                        mechanisms for interpretable computer vision pipelines.</p>
+                    <span class="text-xs text-slate-400">Explore research areas</span>
                 </div>
 
             </div>
+
+            <script>
+                let currentSlide = 0;
+                const slides = document.querySelectorAll('.carousel-slide');
+                const dots = document.querySelectorAll('#carouselDots button');
+
+                function goToSlide(index) {
+                    slides[currentSlide].classList.add('hidden');
+                    slides[currentSlide].classList.remove('active');
+
+                    currentSlide = index;
+
+                    slides[currentSlide].classList.remove('hidden');
+                    slides[currentSlide].classList.add('active');
+
+                    dots.forEach((dot, i) => {
+                        dot.className = i === currentSlide
+                            ? 'w-6 h-2 rounded-full bg-brand-600'
+                            : 'w-2 h-2 rounded-full bg-slate-300';
+                    });
+                }
+
+                function nextSlide() {
+                    goToSlide((currentSlide + 1) % slides.length);
+                }
+
+                function prevSlide() {
+                    goToSlide((currentSlide - 1 + slides.length) % slides.length);
+                }
+            </script>
+
         </section>
 
         <!-- ==================== NEWS & UPDATES SECTION ==================== -->
@@ -429,7 +547,7 @@
     <!-- ==================== FOOTER ==================== -->
     <footer
         class="border-t border-slate-200/80 bg-white/50 backdrop-blur-md py-6 px-4 text-center text-xs text-slate-400 mt-auto font-sans">
-        <p>© Copyright 2026 Academic Portfolio. Designed By - Md. Atiqur Rahman Sifat.</p>
+        <p>© 2027 Academic Portfolio. All Rights Reserved. Designed & Developed by Md. Atiqur Rahman Sifat.</p>
     </footer>
 
     <!-- ==================== JAVASCRIPT ==================== -->
